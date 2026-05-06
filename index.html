@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free API Product List</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Free API Product List</p>
+                <h1>Random Products</h1>
+                <p class="intro">Browse the latest random product data from the free API and filter by name, brand, or category.</p>
+            </div>
+            <div class="controls">
+                <label class="search-group">
+                    <span>Search</span>
+                    <input id="searchInput" type="search" placeholder="Search products..." autocomplete="off" />
+                </label>
+                <button id="reloadButton" type="button">Reload Products</button>
+            </div>
+        </header>
+
+        <section id="statusBar" class="status-bar">
+            <div id="loader" class="loader hidden">Loading products…</div>
+            <div id="errorMessage" class="error-message hidden"></div>
+        </section>
+
+        <main>
+            <section id="productGrid" class="product-grid"></section>
+        </main>
+    </div>
+
+    <script src="logic.js"></script>
+</body>
+</html>
